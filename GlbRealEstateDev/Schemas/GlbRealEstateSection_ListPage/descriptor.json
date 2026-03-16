@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "eb014ae1-2c01-4e81-88e7-1ffe22c28e9f",
+    "Name": "GlbRealEstateSection_ListPage",
+    "ModifiedOnUtc": "\/Date(1773660044000)\/",
+    "Parent": {
+      "UId": "b7b898d0-8c77-4953-c097-23fa6800da02",
+      "Name": "ListPageV3Template"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Real Estate list page"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "6db166da-582a-497d-916b-62fa7c8dbfad",
+    "name": "Creatio GlbRealEstate",
+    "description": "Login to Creatio and call GlbRealEstateSumService",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "16208483"
+  },
+  "item": [
+    {
+      "name": "1. Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// Method 1: read BPMCSRF token from Postman cookie storage",
+              "let bpmCsrfToken = pm.cookies.get('BPMCSRF');",
+              "",
+              "// Method 2: parse Set-Cookie response header directly",
+              "if (!bpmCsrfToken) {",
+              "    pm.response.headers.all()",
+              "        .filter(header => header.key.toLowerCase() === 'set-cookie')",
+              "        .forEach(header => {",
+              "            const match = header.value.match(/BPMCSRF=([^;]+)/);",
+              "            if (match) bpmCsrfToken = match[1];",
+              "        });",
+              "}",
+              "",
+              "if (bpmCsrfToken) {",
+              "    pm.collectionVariables.set('bpmcsrf', bpmCsrfToken);",
+              "    console.log('BPMCSRF token saved: ' + bpmCsrfToken);",
+              "} else {",
+              "    console.warn('BPMCSRF token not found! Check Postman cookie settings for localhost.');",
+              "}",
+              "",
+              "pm.test('Login successful (Code 0)', function () {",
+              "    const responseJson = pm.response.json();",
+              "    pm.expect(responseJson.Code).to.eql(0);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"UserName\": \"Supervisor\",\n  \"UserPassword\": \"Supervisor\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/ServiceModel/AuthService.svc/Login",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "ServiceModel",
+            "AuthService.svc",
+            "Login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. GetRealEstatePriceSum",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200', function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "pm.test('Response has sum field', function () {",
+              "    const json = pm.response.json();",
+              "    pm.expect(json).to.have.property('sum');",
+              "    console.log('sum = ' + json.sum);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "BPMCSRF",
+            "value": "{{bpmcsrf}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"realEstateTypeId\": \"3fbb8205-e715-431f-9b86-62821816a1f2\",\n  \"offerTypeId\": \"e4894db3-4674-48a5-9c1f-fa5a6b38ffae\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/0/rest/GlbRealEstateSumService/GetRealEstatePriceSum",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "0",
+            "rest",
+            "GlbRealEstateSumService",
+            "GetRealEstatePriceSum"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://localhost:4430",
+      "type": "string"
+    },
+    {
+      "key": "bpmcsrf",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}

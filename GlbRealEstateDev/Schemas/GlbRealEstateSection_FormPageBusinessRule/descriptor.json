@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "3f26e0ea-60bf-4cd2-a8a5-38c1ae6cc01c",
+    "Name": "GlbRealEstateSection_FormPageBusinessRule",
+    "ModifiedOnUtc": "\/Date(1773447268000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Real Estate form page (Business rules)",
+    "DependsOn": []
+  }
+}

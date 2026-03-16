@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "3e3c975e-3110-46d6-a1a8-4d00bd4c1f4d",
+    "Name": "GlbCreateRealEstateViewingsProcess",
+    "ModifiedOnUtc": "\/Date(1773677383000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "GlbCreateRealEstateViewingsProcess",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Real Estate Viewing" />
+			<Item Name="Columns.GlbComment.Caption" Value="GlbComment" />
+			<Item Name="Columns.GlbOwner.Caption" Value="GlbOwner" />
+			<Item Name="Columns.GlbPotentialCustomer.Caption" Value="GlbPotentialCustomer" />
+			<Item Name="Columns.GlbRealEstate.Caption" Value="GlbRealEstate" />
+			<Item Name="Columns.GlbViewingDateTime.Caption" Value="GlbViewingDateTime" />
+		</Items>
+	</Group>
+</Resources>

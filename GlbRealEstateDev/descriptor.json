@@ -1,0 +1,45 @@
+﻿{
+  "Descriptor": {
+    "UId": "afd5b6e4-c7d9-acdb-4e2b-68c0da145541",
+    "Name": "GlbRealEstateDev",
+    "Type": 1,
+    "ModifiedOnUtc": "\/Date(1773424991000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/GlbRealEstateDev.csproj",
+    "DependsOn": [
+      {
+        "UId": "012e2e14-082b-ac2b-da5a-2fc87bad41d4",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCore",
+        "Type": 1
+      },
+      {
+        "UId": "06d9ef10-51d8-122c-8933-9212e84236c9",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtBase"
+      },
+      {
+        "UId": "31fb3696-57b3-48c2-abe8-5a74e3530ca7",
+        "PackageVersion": "7.8.0",
+        "Name": "BankSales_BCJ_Lending_Marketing"
+      },
+      {
+        "UId": "422cc048-65aa-8f90-e8ed-7fa6d5ab06b1",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtNUI"
+      },
+      {
+        "UId": "70ff4e5f-d0af-6a9b-e063-f7171aac2c42",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtUIPlatform",
+        "Type": 1
+      },
+      {
+        "UId": "f4ba33cf-5a6c-ccc0-f401-cb6bb16c1039",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtUIPlatform7x",
+        "Type": 1
+      }
+    ]
+  }
+}

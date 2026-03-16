@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="AddonConfig.Rules.250a77e0-8877-bb02-4f83-b23272605386.Caption" Value="Setup comment to required" />
+			<Item Name="Caption" Value="Real Estate form page (Business rules)" />
+		</Items>
+	</Group>
+</Resources>

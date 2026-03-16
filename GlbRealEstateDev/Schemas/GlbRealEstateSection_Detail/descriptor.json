@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "670d4ea7-ca6b-4fc9-a62e-f14881ec5ff9",
+    "Name": "GlbRealEstateSection_Detail",
+    "ModifiedOnUtc": "\/Date(1773432744000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Real Estate detail",
+    "DependsOn": []
+  }
+}

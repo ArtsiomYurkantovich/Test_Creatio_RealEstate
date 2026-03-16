@@ -1,0 +1,8 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstate/GlbRealEstate.cs" Condition="Exists('$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstate/GlbRealEstate.cs')" />
+		<Compile Include="$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateOfferType/GlbRealEstateOfferType.cs" Condition="Exists('$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateOfferType/GlbRealEstateOfferType.cs')" />
+		<Compile Include="$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateType/GlbRealEstateType.cs" Condition="Exists('$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateType/GlbRealEstateType.cs')" />
+		<Compile Include="$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateViewing/GlbRealEstateViewing.cs" Condition="Exists('$(PkgPath)/GlbRealEstateDev/Schemas/GlbRealEstateViewing/GlbRealEstateViewing.cs')" />
+	</ItemGroup>
+</Project>

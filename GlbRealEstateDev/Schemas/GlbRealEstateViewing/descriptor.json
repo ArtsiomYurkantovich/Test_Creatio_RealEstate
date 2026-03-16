@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c0b0d81e-0c2f-4785-b102-2482058489fb",
+    "Name": "GlbRealEstateViewing",
+    "ModifiedOnUtc": "\/Date(1773529601000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Real Estate Viewing",
+    "DependsOn": []
+  }
+}

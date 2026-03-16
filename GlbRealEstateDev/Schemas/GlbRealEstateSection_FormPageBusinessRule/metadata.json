@@ -1,0 +1,79 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "3f26e0ea-60bf-4cd2-a8a5-38c1ae6cc01c",
+      "A2": "GlbRealEstateSection_FormPageBusinessRule",
+      "A5": "c7b2e9b6-e060-472e-a88e-9d337801833d",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "afd5b6e4-c7d9-acdb-4e2b-68c0da145541",
+      "B8": "8.3.2.4199",
+      "AD1": "bc6d3d4e-0782-4442-9c61-ad6f44782231",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "250a77e0-8877-bb02-4f83-b23272605386",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "c21d8af8-0e5d-4318-827f-e0e493f6234b",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "7f5e33df-e530-14d9-fca4-1b090e5ade1b",
+                  "BGC1": 1,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "0c83ffd0-5053-bb62-2559-cfc7def098e1",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "9d25827d-6447-17d9-cd23-956451b36720",
+                        "BRE1": "Float2",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "PDS_GlbPrice"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "c4eb71d5-f803-9c12-ad6d-a79370322432",
+                        "BRE1": "Float2",
+                        "BVE1": 100000.0
+                      },
+                      "BCO3": 7
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionRequiredElement",
+                    "UId": "2515c7ce-c517-2fa0-6187-38a86ef10a06",
+                    "BRA4": "CommentInput"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "b426363d-cc0f-0ff3-a98a-2a537e552758",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "a5da7b2a-d215-f77f-70a1-0f89816dc8a0",
+                "BRT1": "PDS_GlbPrice"
+              }
+            ],
+            "BR3": "BusinessRule_26abc14"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "4a1e81b4-4e97-4a83-a344-aceab07d52d1",
+    "Name": "GlbRealEstateViewingRelatedPage",
+    "ModifiedOnUtc": "\/Date(1773482318000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "GlbRealEstateViewing (Page settings)",
+    "DependsOn": []
+  }
+}

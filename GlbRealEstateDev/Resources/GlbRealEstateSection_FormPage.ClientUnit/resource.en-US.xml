@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Real Estate form page" />
+			<Item Name="LocalizableStrings.AreaNegativeMessage.Value" Value="Area cannot be negative." />
+			<Item Name="LocalizableStrings.ButtonPrintReport_caption.Value" Value="Print report" />
+			<Item Name="LocalizableStrings.ExpansionPanel_oapoion_title.Value" Value="Real Estate Viewing" />
+			<Item Name="LocalizableStrings.GridDetailAddBtn_caption.Value" Value="New" />
+			<Item Name="LocalizableStrings.GridDetailExportDataBtn_caption.Value" Value="Export to Excel" />
+			<Item Name="LocalizableStrings.GridDetailImportDataBtn_caption.Value" Value="Data import" />
+			<Item Name="LocalizableStrings.GridDetailRefreshBtn_caption.Value" Value="Refresh" />
+			<Item Name="LocalizableStrings.GridDetailSearchFilter_placeholder.Value" Value="Search" />
+			<Item Name="LocalizableStrings.GridDetailSettingsBtn_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.GridDetail_Comment.Value" Value="Comment" />
+			<Item Name="LocalizableStrings.GridDetail_Owner.Value" Value="Owner" />
+			<Item Name="LocalizableStrings.GridDetail_PotentialCustomer.Value" Value="Potential Customer" />
+			<Item Name="LocalizableStrings.GridDetail_ViewingDateTime.Value" Value="Viewing Date Time" />
+			<Item Name="LocalizableStrings.PriceNegativeMessage.Value" Value="Price cannot be negative" />
+			<Item Name="LocalizableStrings.addRecord_q9dpdeh_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_t5dyahk_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>

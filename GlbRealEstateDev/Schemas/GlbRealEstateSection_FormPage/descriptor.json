@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "bc6d3d4e-0782-4442-9c61-ad6f44782231",
+    "Name": "GlbRealEstateSection_FormPage",
+    "ModifiedOnUtc": "\/Date(1773700491000)\/",
+    "Parent": {
+      "UId": "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9",
+      "Name": "PageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Real Estate form page"
+  }
+}

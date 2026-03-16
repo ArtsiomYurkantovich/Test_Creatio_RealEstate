@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Real Estate" />
+			<Item Name="Columns.GlbArea.Caption" Value="Area" />
+			<Item Name="Columns.GlbComment.Caption" Value="Comment" />
+			<Item Name="Columns.GlbCommission.Caption" Value="Commission" />
+			<Item Name="Columns.GlbName.Caption" Value="Name" />
+			<Item Name="Columns.GlbPrice.Caption" Value="Price, USD" />
+			<Item Name="Columns.GlbRealEstateOfferType.Caption" Value="Real estate offer type" />
+			<Item Name="Columns.GlbRealEstateType.Caption" Value="Real estate type" />
+		</Items>
+	</Group>
+</Resources>
