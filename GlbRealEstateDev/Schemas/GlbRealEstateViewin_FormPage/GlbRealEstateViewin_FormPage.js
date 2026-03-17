@@ -1,6 +1,40 @@
-define("GlbRealEstateViewing_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/()/**SCHEMA_ARGS*/ {
+define("GlbRealEstateViewin_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/()/**SCHEMA_ARGS*/ {
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
+			{
+				"operation": "merge",
+				"name": "CardContentWrapper",
+				"values": {
+					"padding": {
+						"left": "small",
+						"right": "small",
+						"top": "none",
+						"bottom": "none"
+					},
+					"visible": true,
+					"color": "transparent",
+					"borderRadius": "none",
+					"alignItems": "stretch"
+				}
+			},
+			{
+				"operation": "remove",
+				"name": "SideAreaProfileContainer"
+			},
+			{
+				"operation": "merge",
+				"name": "Tabs",
+				"values": {
+					"styleType": "default",
+					"mode": "tab",
+					"bodyBackgroundColor": "primary-contrast-500",
+					"selectedTabTitleColor": "auto",
+					"tabTitleColor": "auto",
+					"underlineSelectedTabColor": "auto",
+					"headerBackgroundColor": "auto",
+					"allowToggleClose": true
+				}
+			},
 			{
 				"operation": "insert",
 				"name": "PotentialCustomerComboBox",
@@ -126,7 +160,6 @@ define("GlbRealEstateViewing_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				"index": 1
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
-
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
 			{
 				"operation": "merge",
@@ -194,7 +227,6 @@ define("GlbRealEstateViewing_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				}
 			}
 		]/**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/,
-
 		modelConfigDiff: /**SCHEMA_MODEL_CONFIG_DIFF*/[
 			{
 				"operation": "merge",
@@ -232,7 +264,6 @@ define("GlbRealEstateViewing_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-
 		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
 		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/

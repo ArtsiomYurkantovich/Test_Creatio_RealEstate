@@ -2,13 +2,12 @@
   "Descriptor": {
     "UId": "98b8a78e-9666-4d80-b8a2-1cc774e7ecec",
     "Name": "GlbRealEstateViewin_FormPage",
-    "ModifiedOnUtc": "\/Date(1773530674000)\/",
+    "ModifiedOnUtc": "\/Date(1773704901000)\/",
     "Parent": {
       "UId": "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9",
       "Name": "PageWithTabsFreedomTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "GlbRealEstateViewing form page",
-    "DependsOn": []
+    "Caption": "GlbRealEstateViewing form page"
   }
 }

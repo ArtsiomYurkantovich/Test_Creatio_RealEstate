@@ -56,9 +56,17 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 			cardState === "copy" ||
 			isProcessRunning;
 	}
-
+	
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
+			{
+				"operation": "remove",
+				"name": "SideContainer"
+			},
+			{
+				"operation": "remove",
+				"name": "SideAreaProfileContainer"
+			},
 			{
 				"operation": "merge",
 				"name": "Tabs",
@@ -620,7 +628,7 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 								"enable": true,
 								"multiple": true
 							},
-							"numeration": false
+							"numeration": true
 						}
 					},
 					"items": "$ViewingsDataGrid",
@@ -636,7 +644,8 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 							"id": "72cc21b1-870e-0dc6-1859-af491bdd6739",
 							"code": "RealEstateViewingsDS_GlbPotentialCustomer",
 							"caption": "#ResourceString(GridDetail_PotentialCustomer)#",
-							"dataValueType": 10
+							"dataValueType": 10,
+							"width": 200
 						},
 						{
 							"id": "4dbaba1d-9af7-42b1-d529-aed6a47f63fb",
@@ -683,7 +692,6 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				"index": 4
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
-
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
 			{
 				"operation": "merge",
@@ -787,7 +795,15 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 									"loadOnChange": true,
 									"name": "ViewingsDataGrid_PredefinedFilter"
 								}
-							]
+							],
+							"sortingConfig": {
+								"default": [
+									{
+										"direction": "asc",
+										"columnName": "GlbPotentialCustomer"
+									}
+								]
+							}
 						},
 						"viewModelConfig": {
 							"attributes": {
@@ -836,7 +852,6 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				}
 			}
 		]/**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/,
-
 		modelConfigDiff: /**SCHEMA_MODEL_CONFIG_DIFF*/[
 			{
 				"operation": "merge",
@@ -890,7 +905,6 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-
 		handlers: /**SCHEMA_HANDLERS*/[
 			{
 				request: "crt.HandleViewModelInitRequest",
@@ -965,10 +979,8 @@ define("GlbRealEstateSection_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, func
 				}
 			}
 		]/**SCHEMA_HANDLERS*/,
-
 		converters: /**SCHEMA_CONVERTERS*/{
 		}/**SCHEMA_CONVERTERS*/,
-
 		validators: /**SCHEMA_VALIDATORS*/{
 			"glb.NonNegativeNumber": {
 				"validator": function(config) {
